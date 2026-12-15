@@ -1,0 +1,8 @@
+node_modules/
+dist/
+_*
+tmp_*
+fix.js
+script.js
+verify.js
+*.log

@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "business": "Polishd Services LLC",
+  "description": "Commercial fleet washing, heavy equipment washing, automotive detailing, and commercial cleaning",
+  "created": "2026-12-15T15:07:28.016Z",
+  "services": [
+    {
+      "id": "fleet-washing",
+      "name": "Fleet Washing",
+      "route": "/c8-preliator",
+      "description": "Trucks, vans, buses, and trailers"
+    },
+    {
+      "id": "detailing",
+      "name": "Detailing",
+      "route": "/heritage",
+      "description": "Interior, exterior, and full detail"
+    },
+    {
+      "id": "heavy-equipment",
+      "name": "Heavy Equipment",
+      "route": "/configurator",
+      "description": "Loaders, excavators, haul trucks, dozers"
+    },
+    {
+      "id": "commercial-cleaning",
+      "name": "Commercial Cleaning",
+      "route": "/",
+      "description": "Kitchens, floors, and facility cleaning"
+    }
+  ],
+  "replacements": {
+    "gen-product-leather.webp": {
+      "photoId": "634007",
+      "url": "https://images.pexels.com/photos/6195956/pexels-photo-6195956.jpeg?cs=srgb&dl=pexels-tima-miroshnichenko-6195956.jpg&fm=jpg",
+      "description": "Man in full protective gear cleaning a glass window",
+      "service": "stainless-steel-polishing",
+      "section": "services-commercial-cleaning"
+    },
+    "gen-product-espresso.webp": {
+      "photoId": "8774387",
+      "url": "https://images.pexels.com/photos/8774387/pexels-photo-8774387.jpeg?cs=srgb&dl=pexels-tima-miroshnichenko-8774387.jpg&fm=jpg",
+      "description": "High-angle view of industrial metal laundry carts in a laundry facility",
+      "service": "floor-care",
+      "section": "services-commercial-cleaning"
+    },
+    "gen-product-cufflinks.webp": {
+      "photoId": "9464969",
+      "url": "https://images.pexels.com/photos/9464969/pexels-photo-9464969.jpeg?cs=srgb&dl=pexels-andrey-kirsanov-9464969.jpg&fm=jpg",
+      "description": "A professional window cleaner working on a tall modern building",
+      "service": "window-cleaning",
+      "section": "services-commercial-cleaning"
+    },
+    "gen-boutique-still.webp": {
+      "photoId": "15466185",
+      "url": "https://images.pexels.com/photos/15466185/pexels-photo-15466185.jpeg?cs=srgb&dl=pexels-mohammed-anis-133964719-15466185.jpg&fm=jpg",
+      "description": "Professional window cleaners working on a skyscraper in Abu Dhabi",
+      "service": "commercial-kitchen-cleaning",
+      "section": "services-commercial-cleaning"
+    },
+    "gen-product-scarf.webp": {
+      "photoId": "4099258",
+      "url": "https://images.pexels.com/photos/4099258/pexels-photo-4099258.jpeg?cs=srgb&dl=pexels-matilda-wormwood-4099258.jpg&fm=jpg",
+      "description": "A hand wearing a blue glove wipes a surface with a cloth",
+      "service": "stainless-steel-polishing",
+      "section": "services-commercial-cleaning"
+    },
+    "gen-verona.webp": {
+      "photoId": "12040655",
+      "url": "https://images.pexels.com/photos/12040655/pexels-photo-12040655.jpeg?cs=srgb&dl=pexels-matreding-12040655.jpg&fm=jpg",
+      "description": "Man in red jacket and black pants sitting on white concrete building",
+      "service": "fleet-washing",
+      "section": "gallery-backgrounds"
+    },
+    "gen-stelvio.webp": {
+      "photoId": "34668154",
+      "url": "https://images.pexels.com/photos/34668154/pexels-photo-34668154.jpeg?cs=srgb&dl=pexels-luc-van-hao-2157210948-34668154.jpg&fm=jpg",
+      "description": "Two workers clean windows on a modern glass building facade",
+      "service": "exterior-detailing",
+      "section": "gallery-backgrounds"
+    },
+    "gen-hero-studio.webp": {
+      "photoId": "34153042",
+      "url": "https://images.pexels.com/photos/34153042/pexels-photo-34153042.jpeg?cs=srgb&dl=pexels-hartonosbg-34153042.jpg&fm=jpg",
+      "description": "Three window cleaners suspended on ropes clean a modern glass building facade",
+      "service": "full-detailing",
+      "section": "hero-background"
+    },
+    "gen-editorial-grille.webp": {
+      "photoId": "34517611",
+      "url": "https://images.pexels.com/photos/34517611/pexels-photo-34517611.jpeg?cs=srgb&dl=pexels-manh-cuong-le-2155495806-34517611.jpg&fm=jpg",
+      "description": "Two window cleaners suspended on a modern skyscraper",
+      "service": "office-cleaning",
+      "section": "gallery-images"
+    },
+    "gen-como.webp": {
+      "photoId": "17651101",
+      "url": "https://images.pexels.com/photos/17651101/pexels-photo-17651101.jpeg?cs=srgb&dl=pexels-ninobur-17651101.jpg&fm=jpg",
+      "description": "Cleaning supplies and tools outside a building entrance",
+      "service": "commercial-cleaning",
+      "section": "gallery-images"
+    }
+  },
+  "legacyFixes": {
+    "boutique-route": "/",
+    "view-collection-label": "View Cleaning Services",
+    "collection-to-cleaning-services": true,
+    "site-header-cleaning-link": "/",
+    "demo-note": "Commercial Cleaning demonstration"
+  },
+  "directories": {
+    "detailing": "public/images/polishd/detailing/",
+    "fleet": "public/images/polishd/fleet/",
+    "commercialCleaning": "public/images/polishd/commercial-cleaning/",
+    "gallery": "public/images/polishd/gallery/",
+    "backgrounds": "public/images/polishd/backgrounds/"
+  },
+  "downloadedImages": {
+    "commercial-kitchen-deep-cleaning.jpg": {
+      "photoId": "6612168",
+      "url": "https://images.pexels.com/photos/6612168/pexels-photo-6612168.jpeg?cs=srgb&dl=pexels-tima-miroshnichenko-6612168.jpg&fm=jpg",
+      "description": "A hand holds a white spray bottle against a green background, perfect for cleaning product concepts",
+      "service": "commercial-kitchen-cleaning",
+      "size": 1967746
+    },
+    "commercial-floor-scrubbing.jpg": {
+      "photoId": "6196566",
+      "url": "https://images.pexels.com/photos/6196566/pexels-photo-6196566.jpeg?cs=srgb&dl=pexels-tima-miroshnichenko-6196566.jpg&fm=jpg",
+      "description": "Person in gray sweater mopping and cleaning the floor",
+      "service": "floor-care",
+      "size": 1953214
+    },
+    "stainless-steel-polishing.jpg": {
+      "photoId": "3769711",
+      "url": "https://images.pexels.com/photos/3769711/pexels-photo-3769711.jpeg?cs=srgb&dl=pexels-olly-3769711.jpg&fm=jpg",
+      "description": "Top view of unrecognizable person in yellow gloves cleaning and polishing white surface",
+      "service": "stainless-steel-polishing",
+      "size": 1352033
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Independent, non-commercial concept study. Not an official Spyker publication.
+# Deliberately excluded from search indexing.
+User-agent: *
+Disallow: /
